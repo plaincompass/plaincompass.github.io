@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plaincompass.github.io/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://plaincompass.github.io/category/china/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://plaincompass.github.io/category/china/beijing/</loc>
@@ -27,6 +27,10 @@
   <url>
     <loc>https://plaincompass.github.io/category/china/shaghai/</loc>
     <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://plaincompass.github.io/category/china/yenji/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://plaincompass.github.io/category/japan/</loc>
@@ -91,6 +95,10 @@
   <url>
     <loc>https://plaincompass.github.io/posts/china/beijing/forbiddencity/</loc>
     <lastmod>2026-11-10</lastmod>
+  </url>
+  <url>
+    <loc>https://plaincompass.github.io/posts/china/yenji/baekdu-mountain-changbaishan-east-ridge-en/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://plaincompass.github.io/posts/china/qinghai/chaka-salt-lake/</loc>
